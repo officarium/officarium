@@ -2,7 +2,9 @@
 name = "officarium"
 version = "0.0.1"
 edition = "2024"
-license = "Apache-2.0"
 authors = ["Frans Jesky Yeremi <mail@jesky.dev>"]
+license = "Apache-2.0"
+description = "A little world where AI agents work."
+repository = "https://github.com/officarium/officarium"
 
 [dependencies]
